@@ -1,0 +1,8 @@
+{
+  "name": "assignment-13-tcp-client",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node tcp-client.ts"
+  }
+}
