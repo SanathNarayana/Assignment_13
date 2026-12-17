@@ -3,8 +3,8 @@ import { createConnection } from 'node:net';
 import { createInterface } from 'node:readline';
 
 // Server address provided in class (can be overridden: node tcp-client.ts <host> <port>)
-const HOST: string = process.argv[2] ?? 'localhost';
-const PORT: number = Number(process.argv[3] ?? 3000);
+const HOST: string = process.argv[2] ?? '0.tcp.eu.ngrok.io';
+const PORT: number = Number(process.argv[3] ?? 27025);
 
 const client = createConnection({ host: HOST, port: PORT }, () => {
   console.log(`Connected to ${HOST}:${PORT}. Type a message and press Enter (Ctrl+C to quit).`);
